@@ -1,4 +1,4 @@
-# bucket 🍓🪣
+# bucket 🪣
 
 Custom [scoop bucket](https://github.com/ScoopInstaller/Scoop/wiki/Buckets) for Strawberry Home.
 
