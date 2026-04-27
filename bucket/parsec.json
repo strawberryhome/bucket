@@ -1,0 +1,28 @@
+{
+    "version": "150-103a",
+    "description": "Remote desktop software",
+    "homepage": "https://parsec.app",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://unity.com/legal/parsec-additional-terms"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://web.archive.org/web/20260427165745id_/https://builds.parsec.app/package/parsec-flat-windows.zip#/dl.zip",
+            "hash": "793f38870057b51f9675877aee98fd547ac0674ff2cfde66b1f30846193fd1a3"
+        }
+    },
+    "pre_install": [
+        "'hotkey.json', 'config.txt', 'config.json', 'log.txt' | ForEach-Object {",
+        "    if (!(Test-Path -Path \"$persist_dir\\$_\")) {",
+        "        New-Item -Type File \"$dir\\$_\" | Out-Null",
+        "    }",
+        "}"
+    ],
+    "persist": [
+        "hotkey.json",
+        "config.txt",
+        "config.json",
+        "log.txt"
+    ]
+}
