@@ -1,6 +1,6 @@
 {
     "version": "9.5.6",
-    "description": "A User-Focused Photo & File Management System (Alpha)",
+    "description": "User-focused photo & file management system with tags (Alpha)",
     "notes": "Alpha software, released with no guarantees. Report any issues to the developers at https://github.com/TagStudioDev/TagStudio",
     "homepage": "https://docs.tagstud.io/",
     "license": "GPL-3.0-only",
